@@ -115,7 +115,7 @@ export const portfolioData = {
     }
   ],
   "content_json": {},
-  "views_count": 30,
+  "views_count": 31,
   "created_at": "2026-11-26T17:09:37.302456+00:00",
   "updated_at": "2026-11-26T17:09:41.875+00:00"
 };
